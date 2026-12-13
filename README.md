@@ -1,8 +1,8 @@
-# Full-stack Developer Capstone: Cars Dealership
+# fullstack_developer_capstone
 
-**Project name:** Cars Dealership (IBM Full-Stack Developer Capstone, xrwvm-fullstack_developer_capstone)
+**Project name:** fullstack_developer_capstone
 
-A responsive web application for Cars Dealership, a national car retailer in the U.S. Users can see the list of dealership branches, filter them by state, view a dealer's details and reviews, and (after logging in) post their own reviews. Each review is analyzed by a sentiment analyzer microservice.
+Best Cars dealership web application (IBM Full-Stack Developer Capstone). Users can see the list of dealership branches, filter them by state, view a dealer's details and reviews, and (after logging in) post their own reviews. Each review is analyzed by a sentiment analyzer microservice.
 
 ## Technologies
 
